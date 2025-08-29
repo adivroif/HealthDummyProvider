@@ -1,0 +1,82 @@
+[
+  {
+    "patientID": "998998998",
+    "patientName": "בוריס",
+    "patientSurname": "כהן",
+    "patientEmail": "bc@example.com",
+    "patientPhone": "055-5654646",
+    "patientAddress": {
+      "city": "חולון",
+      "street": "ששת הימים",
+      "postalCode": "5849012",
+      "houseNumber": "19"
+    },
+    "healthProvider": "כללית",
+    "gender": "M",
+    "dateOfBirth": "1975-07-23"
+  },
+  {
+    "patientID": "123456789",
+    "patientName": "נועה",
+    "patientSurname": "לוי",
+    "patientEmail": "noa.levi@example.com",
+    "patientPhone": "054-1234567",
+    "patientAddress": {
+      "city": "תל אביב",
+      "street": "אבן גבירול",
+      "postalCode": "6209803",
+      "houseNumber": "12"
+    },
+    "healthProvider": "מכבי",
+    "gender": "F",
+    "dateOfBirth": "1990-04-15"
+  },
+  {
+    "patientID": "234567891",
+    "patientName": "יואב",
+    "patientSurname": "שרון",
+    "patientEmail": "yoav.sharon@example.com",
+    "patientPhone": "052-9988776",
+    "patientAddress": {
+      "city": "ירושלים",
+      "street": "יפו",
+      "postalCode": "9100001",
+      "houseNumber": "45"
+    },
+    "healthProvider": "מאוחדת",
+    "gender": "M",
+    "dateOfBirth": "1985-11-02"
+  },
+  {
+    "patientID": "345678912",
+    "patientName": "איילת",
+    "patientSurname": "רוזן",
+    "patientEmail": "ayelet.rosen@example.com",
+    "patientPhone": "050-3344556",
+    "patientAddress": {
+      "city": "חיפה",
+      "street": "שדרות הנשיא",
+      "postalCode": "3467701",
+      "houseNumber": "101"
+    },
+    "healthProvider": "לאומית",
+    "gender": "F",
+    "dateOfBirth": "1979-09-12"
+  },
+  {
+    "patientID": "456789123",
+    "patientName": "מוחמד",
+    "patientSurname": "עלי",
+    "patientEmail": "m.ali@example.com",
+    "patientPhone": "053-7891234",
+    "patientAddress": {
+      "city": "נצרת",
+      "street": "אל נור",
+      "postalCode": "1610001",
+      "houseNumber": "7"
+    },
+    "healthProvider": "כללית",
+    "gender": "M",
+    "dateOfBirth": "1995-01-05"
+  }
+]
